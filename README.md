@@ -18,7 +18,7 @@ The channel sum is unchanged by a permutation of the code channels. It therefore
 
 ## Method
 
-ECDL extends convolutional dictionary learning to symmetry groups of the form \(\mathbb{R}^2 \rtimes H\), where \(H\) specifies the rotations and, when included, reflections of interest.
+ECDL extends convolutional dictionary learning to symmetry groups of the form $\(\mathbb{R}^2 \rtimes H\)$, where $\(H\)$ specifies the rotations and, when included, reflections of interest.
 
 - **Structured dictionaries.** Basis expansions enforce the transformation laws of the convolutional filters and tie parameters across symmetry-related orientations.
 - **Sparse coding and reconstruction.** The dictionary structure gives sufficient conditions for geometric consistency of the sparse coding and reconstruction maps.
