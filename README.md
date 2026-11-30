@@ -5,7 +5,7 @@ Changes in input orientation should induce predictable changes in a sparse repre
 ## Rotation equivariance demo
 
 <p align="center">
-  <img src="assets/rotation_equivariance.gif"
+  <img src="rotation_equivariance.gif"
        alt="A rotating handwritten digit 6, with 3D sparse codes and channel-summed activation maps for ECDL-C24 and conventional CDL"
        width="100%">
 </p>
