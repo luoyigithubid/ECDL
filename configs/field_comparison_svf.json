@@ -1,0 +1,59 @@
+{
+  "base": {
+    "dataset": "svf",
+    "dictionary_size": [
+      11,
+      11,
+      2
+    ],
+    "signal_fields": [
+      {
+        "representation": "irrep",
+        "id": [
+          1,
+          1
+        ],
+        "count": 1
+      }
+    ],
+    "augmentation": "none",
+    "lambda": 0.05,
+    "threads": 1,
+    "training": {
+      "iterations": 300,
+      "inner_iterations": 1,
+      "tolerance": 0.001,
+      "batch_size":64
+    },
+    "symmetry_group": "D4",
+    "parameter_budget": 736
+  },
+  "variants": [
+
+    {"label":"regular","code_fields":[{"representation":"regular","count":1}]},
+
+    {"label":"irrep00__regular","code_fields":[{"representation":"trivial","count":1},{"representation":"regular","count":1}]},
+    {"label":"irrep02__regular","code_fields":[{"representation":"irrep","id":[0,2],"count":1},{"representation":"regular","count":1}]},
+    {"label":"irrep11__regular","code_fields":[{"representation":"irrep","id":[1,1],"count":1},{"representation":"regular","count":1}]},
+    {"label":"irrep12__regular","code_fields":[{"representation":"irrep","id":[1,2],"count":1},{"representation":"regular","count":1}]},
+
+    {"label":"irrep00__irrep11","code_fields":[{"representation":"trivial","count":1},{"representation":"irrep","id":[1,1],"count":1}]},
+    {"label":"irrep02__irrep12","code_fields":[{"representation":"irrep","id":[0,2],"count":1},{"representation":"irrep","id":[1,2],"count":1}]},
+    {"label":"irrep11__irrep12","code_fields":[{"representation":"irrep","id":[1,1],"count":1},{"representation":"irrep","id":[1,2],"count":1}]},
+
+    {"label":"irrep00__irrep02__irrep12","code_fields":[{"representation":"trivial","count":1},{"representation":"irrep","id":[0,2],"count":1},{"representation":"irrep","id":[1,2],"count":1}]},
+
+    {"label":"irrep00__irrep02__irrep11__irrep12","code_fields":[{"representation":"trivial","count":1},{"representation":"irrep","id":[0,2],"count":1},{"representation":"irrep","id":[1,1],"count":1},{"representation":"irrep","id":[1,2],"count":1}]},
+
+    {"label":"irrep00__irrep02__irrep11__irrep12__regular","code_fields":[{"representation":"trivial","count":1},{"representation":"irrep","id":[0,2],"count":1},{"representation":"irrep","id":[1,1],"count":1},{"representation":"irrep","id":[1,2],"count":1},{"representation":"regular","count":1}]}
+  ],
+  "seeds": [
+    0,1,2,3,4
+  ],
+  "train_data": "data/svf/train.npz",
+  "validation_data": "data/svf/validation.npz",
+  "coding_options": {
+    "MaxMainIter": 200,
+    "RelStopTol": 1e-06
+  }
+}

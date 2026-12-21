@@ -1,0 +1,43 @@
+{
+  "dataset": "svf",
+  "data": "data/svf/train.npz",
+  "dictionary_size": [
+    11,
+    11,
+    2
+  ],
+  "signal_fields": [
+    {
+      "representation": "irrep",
+      "id": [
+        1,
+        1
+      ],
+      "count": 1
+    }
+  ],
+  "augmentation": "none",
+  "lambda": 0.05,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "threads": 1,
+  "training": {
+    "iterations": 300,
+    "inner_iterations": 1,
+    "tolerance": 0.001,
+    "batch_size": 4
+  },
+  "symmetry_group": "D4",
+  "code_fields": [
+    {
+      "representation": "regular",
+      "count": 8
+    }
+  ],
+  "label": "ECDL_D4"
+}

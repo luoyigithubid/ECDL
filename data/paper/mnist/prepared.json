@@ -1,0 +1,19 @@
+{
+  "signature": {
+    "protocol": "random-pose-v1",
+    "dataset": "mnist",
+    "settings": {
+      "train_per_class": 100,
+      "val_per_class": 20,
+      "test_per_class": 20,
+      "cell_size": 42,
+      "seed": 100
+    }
+  },
+  "files": {
+    "train.npz": "9dd10e5c604a637b7a3ebc9ccb07cb353b9c385622e99f273e2fa74eea6dd727",
+    "validation.npz": "914843970f1ae13754bf87010fc924eb4b69b97bba492df0d7813203083b1da2",
+    "test.npz": "92ee0739e2e1b4e7b4060569e2cd94bcd62233c69b1089635715983aab643292",
+    "info.json": "66335bcbd4bb36167d7b1a3d46188f3910d7a013fc78302a9f9c82b2f60ddc86"
+  }
+}

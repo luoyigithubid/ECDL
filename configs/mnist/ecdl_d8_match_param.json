@@ -1,0 +1,40 @@
+{
+  "dataset": "MNIST",
+  "data": "data/mnist/train.npz",
+  "dictionary_size": [
+    7,
+    7,
+    1
+  ],
+  "signal_fields": [
+    {
+      "representation": "trivial",
+      "count": 1
+    }
+  ],
+  "augmentation": "none",
+  "lambda": 0.05,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "threads": 1,
+  "training": {
+    "iterations": 300,
+    "inner_iterations": 1,
+    "tolerance": 0.001
+  },
+  "label": "ECDL-D8",
+  "symmetry_group": "D8",
+  "parameter_budget": 324,
+  "code_fields": [
+    {
+      "representation": "regular",
+      "count": 9
+    }
+  ]
+
+}

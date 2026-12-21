@@ -1,0 +1,42 @@
+{
+  "seeds": [0, 1, 2, 3, 4],
+  "code_channels": 64,
+  "parameter_budget_atoms": 8,
+  "lambda": 0.05,
+  "threads": 8,
+  "training": {
+    "iterations": 300,
+    "inner_iterations": 1,
+    "tolerance": 0.001
+  },
+  "evaluation": {
+    "max_iterations": 3000,
+    "patch_tolerance": 1e-6,
+    "relative_gap": 0.001,
+    "rho": 1.0,
+    "density_threshold": 1e-6
+  },
+  "datasets": {
+    "mnist": {
+      "qr_batch_size": 8,
+      "prepare": {
+        "train_per_class": 100,
+        "val_per_class": 20,
+        "test_per_class": 20,
+        "cell_size": 42,
+        "seed": 100
+      }
+    },
+    "svf": {
+      "qr_batch_size": 2,
+      "prepare": {
+        "size": 64,
+        "train": 128,
+        "val": 32,
+        "test": 64,
+        "mode": "mixed",
+        "seed": 666666
+      }
+    }
+  }
+}

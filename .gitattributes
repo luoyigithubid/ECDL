@@ -1,0 +1,4 @@
+# The preparation receipts hash the original bytes, including JSON.
+data/paper/** -text
+*.npz binary
+*.gif binary

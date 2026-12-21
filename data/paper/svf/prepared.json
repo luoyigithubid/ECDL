@@ -1,0 +1,20 @@
+{
+  "signature": {
+    "protocol": "random-pose-v1",
+    "dataset": "svf",
+    "settings": {
+      "size": 64,
+      "train": 128,
+      "val": 32,
+      "test": 64,
+      "mode": "mixed",
+      "seed": 666666
+    }
+  },
+  "files": {
+    "train.npz": "4010400af96521b5b83f1f8a113ad6e7cfde6f80d24313a7185a012dfde50d03",
+    "validation.npz": "6e0c4c34c6b3067b56cc3a6193a860dcf76047a695258de41f647d82d4688ba4",
+    "test.npz": "0a4667c64595696871068ef22549ca9fad7a3e0abe2b669ef17beaca316ae7ac",
+    "info.json": "ed9ab359bff6eb32b3229b5b4ee386cc6e70a8e987b922fd7c5c74b74db7cb7f"
+  }
+}

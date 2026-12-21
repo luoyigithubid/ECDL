@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "equivariant-cdl"
+version = "0.3.0"
+description = "Equivariant dictionary learning with reproducible DL/CDL comparisons"
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+license = {file = "LICENSE"}
+dependencies = [
+  "numpy>=1.26,<2",
+  "scipy>=1.11,<1.14",
+  "torch>=2.2.2,<3",
+  "sporco==0.2.1",
+  "e2cnn==0.2.3",
+  "matplotlib>=3.8,<3.10",
+  "scikit-image>=0.22,<0.25",
+  "Pillow>=10",
+  "sympy>=1.13,<1.15",
+  "threadpoolctl>=3"
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
